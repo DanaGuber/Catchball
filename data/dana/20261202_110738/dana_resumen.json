@@ -1,0 +1,12 @@
+{
+  "paciente": "dana",
+  "fecha_inicio": "2026-12-02 11:07:38",
+  "fondo": "Imagen",
+  "cantidad_pelotitas": 10,
+  "velocidad": 3,
+  "tamano_pelotitas_px": 48,
+  "limite_tiempo_s": 240,
+  "duracion_s": 16.28,
+  "pelotitas_atrapadas": 10,
+  "motivo_fin": "completo"
+}
